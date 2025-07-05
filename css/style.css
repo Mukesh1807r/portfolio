@@ -1,0 +1,514 @@
+/* RESET BASE */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #0d0d2b;
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+}
+
+/* STYLISH BUTTON BASE */
+.btn {
+  padding: 12px 24px;
+  margin: 8px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  text-transform: uppercase;
+  border: 2px solid transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+  transition: all 0.4s ease-in-out;
+  background-color: transparent;
+  color: white;
+}
+
+/* GRADIENT OUTLINE EFFECT */
+.btn::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  width: calc(100% + 4px);
+  height: calc(100% + 4px);
+  background: linear-gradient(45deg, #ff416c, #ff4b2b, #1fd1f9, #b621fe);
+  background-size: 300% 300%;
+  z-index: -1;
+  border-radius: 30px;
+  animation: gradient 4s linear infinite;
+}
+
+@keyframes gradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.btn:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+  transform: scale(1.05);
+}
+
+/* ADD ICON STYLE */
+.btn i {
+  margin-left: 10px;
+  transition: transform 0.3s;
+}
+
+.btn:hover i {
+  transform: translateX(4px);
+}
+.button-row {
+  display: flex;
+  flex-wrap: wrap; /* Wrap on small screens */
+  justify-content: center; /* Center align */
+  gap: 20px; /* Space between buttons */
+  margin-top: 40px;
+}
+body {
+  background: #0d0d2b;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  color: white;
+  text-align: center;
+}
+
+/* Navbar */
+.navbar {
+  padding: 20px;
+  background-color: #111;
+}
+
+/* Hero */
+.hero {
+  margin-top: 50px;
+}
+
+/* Button Row Container */
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px; /* space between buttons */
+  padding: 40px 20px;
+}
+
+/* Neon Gradient Buttons */
+.btn {
+  padding: 14px 34px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 30px;
+  text-decoration: none;
+  color: white;
+  position: relative;
+  overflow: hidden;
+  background: transparent;
+  z-index: 1;
+  transition: all 0.3s ease-in-out;
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  border: 2px solid transparent;
+}
+
+/* Gradient border effect */
+.btn::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  width: calc(100% + 4px);
+  height: calc(100% + 4px);
+  border-radius: 30px;
+  background: linear-gradient(45deg, #ff416c, #ff4b2b, #1fd1f9, #b621fe);
+  background-size: 300% 300%;
+  z-index: -1;
+  animation: gradient 5s ease infinite;
+}
+
+@keyframes gradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.btn:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+  transform: scale(1.05);
+}
+
+.btn i {
+  transition: transform 0.3s;
+}
+
+.btn:hover i {
+  transform: translateX(5px);
+}
+
+/* Responsive text center */
+@media (max-width: 600px) {
+  .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+/* Page Layout */
+.profile-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 40px;
+  gap: 60px;
+  flex-wrap: wrap;
+  background: #0d0d2b;
+}
+
+/* Profile Image */
+.profile-img {
+  width: 280px;
+  height: 280px;
+  border-radius: 20px; /* square with soft corners */
+  object-fit: cover;
+  border: 6px solid transparent;
+  background-origin: border-box;
+  background-clip: content-box, border-box;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.2);
+}
+
+
+/* Right Section */
+.profile-right {
+  max-width: 600px;
+  color: white;
+}
+
+.profile-right h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.profile-right h3 {
+  font-size: 24px;
+  color: #aaa;
+  margin-bottom: 20px;
+}
+
+.profile-right p {
+  font-size: 28px;
+  line-height: 1.6;
+  color: #ddd;
+  margin-bottom: 30px;
+}
+
+.highlight {
+  color: #1fd1f9;
+}
+
+/* Reuse Neon Buttons */
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: flex-start;
+}
+
+/* Keep your .btn CSS from earlier */
+/* About Page Layout */
+.about-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  padding: 60px 40px;
+  background: #0d0d2b;
+  color: white;
+}
+
+.about-left {
+  flex: 1;
+  max-width: 300px;
+}
+
+.about-img {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  object-fit: cover;
+  border: 6px solid transparent;
+  background-image: linear-gradient(white, white),
+    linear-gradient(45deg, #ff416c, #1fd1f9, #b621fe);
+  background-origin: border-box;
+  background-clip: content-box, border-box;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+}
+
+.about-right {
+  flex: 2;
+  max-width: 600px;
+}
+
+.about-right h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #1fd1f9;
+}
+
+.about-right p {
+  font-size: 28px;
+  color: #ddd;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* Optional Nav Styling */
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  list-style: none;
+  justify-content: center;
+  margin-top: 10px;
+}
+/* Contact Page Layout */
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 60px;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 60px 40px;
+  background: #0d0d2b;
+  color: white;
+}
+
+.contact-left,
+.contact-right {
+  flex: 1;
+  min-width: 300px;
+  max-width: 500px;
+}
+
+.contact-left h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #1fd1f9;
+}
+
+.contact-left p {
+  font-size: 16px;
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.contact-info {
+  list-style: none;
+  padding: 0;
+  font-size: 16px;
+}
+
+.contact-info li {
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #ddd;
+}
+
+.contact-info a {
+  color: #1fd1f9;
+  text-decoration: none;
+}
+
+/* Contact Form */
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 20px;
+  background-color: #151545;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  color: white;
+  font-size: 15px;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border: 2px solid #1fd1f9;
+}
+
+.contact-form button {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: bold;
+  background: linear-gradient(45deg, #ff416c, #1fd1f9);
+  border: none;
+  color: white;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.contact-form button:hover {
+  transform: scale(1.05);
+}
+
+/* Responsive nav-links */
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+  list-style: none;
+  margin-top: 10px;
+}
+.edu-right p {
+  font-size: 25px;
+  color: #ddd;
+  line-height: 2;
+  margin-bottom: 20px;
+}
+/* Certificate Section */
+.certificate-section {
+  background: #0d0d2b;
+  padding: 60px 20px;
+  color: white;
+}
+
+.certificate-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.cert-card {
+  background: #151545;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 0 15px #1fd1f955;
+  transition: transform 0.3s ease;
+}
+
+.cert-card:hover {
+  transform: scale(1.03);
+}
+
+.cert-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #1fd1f9;
+}
+
+.cert-card p {
+  font-size: 15px;
+  color: #ccc;
+  margin-bottom: 15px;
+}
+
+.cert-card .btn {
+  font-size: 14px;
+  padding: 10px 20px;
+}
+/* Projects Section */
+.projects-section {
+  background: #0d0d2b;
+  padding: 60px 20px;
+  color: white;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.project-card {
+  background: #151545;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 0 15px #1fd1f955;
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+  transform: scale(1.03);
+}
+
+.project-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #1fd1f9;
+}
+
+.project-card p {
+  font-size: 18px;
+  color: #ccc;
+  margin-bottom: 10px;
+}
+
+.project-card .btn {
+  font-size: 14px;
+  padding: 10px 20px;
+  margin-top: 10px;
+}
+/* Skills Section */
+.skills-section {
+  background: #0d0d2b;
+  padding: 60px 20px;
+  color: white;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.skill-card {
+  background: #151545;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px #1fd1f955;
+  transition: transform 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+}
+
+.skill-card h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #1fd1f9;
+}
+
+.skill-card p {
+  font-size: 15px;
+  color: #ccc;
+  line-height: 1.4;
+}
+
+

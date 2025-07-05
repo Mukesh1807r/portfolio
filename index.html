@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mukesh R - Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #0d0d2b, #151545, #1b1b3a);
+      background-size: 400% 400%;
+      animation: gradientBG 10s ease infinite;
+      color: #ffffff;
+    }
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50% }
+      50% { background-position: 100% 50% }
+      100% { background-position: 0% 50% }
+    }
+
+    .navbar {
+      background: #151545;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 0 10px #1fd1f980;
+    }
+
+    .navbar h1 {
+      font-size: 32px;
+      color: #1fd1f9;
+      margin: 0;
+    }
+
+    .profile-section {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      padding: 60px 20px;
+      gap: 50px;
+    }
+
+    .profile-left img.profile-img {
+      width: 280px;
+      height: 280px;
+      border-radius: 20px;
+      object-fit: cover;
+      
+    }
+
+    @keyframes glow {
+      from {
+        box-shadow: 0 0 10px #1fd1f9, 0 0 20px #1fd1f9;
+      }
+      to {
+        box-shadow: 0 0 20px #ff416c, 0 0 40px #ff416c;
+      }
+    }
+
+    .profile-right {
+      max-width: 600px;
+    }
+
+    .profile-right h2 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .profile-right .highlight {
+      color: #1fd1f9;
+    }
+
+    .profile-right h3 {
+      font-size: 18px;
+      color: #ccc;
+      margin-bottom: 20px;
+    }
+
+    .profile-right p {
+      font-size: 20px;
+      line-height: 1.6;
+      margin-bottom: 15px;
+      color: #ddd;
+    }
+
+    .button-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .btn {
+      padding: 12px 20px;
+      font-size: 14px;
+      border: none;
+      border-radius: 30px;
+      color: white;
+      background: linear-gradient(45deg, #ff416c, #1fd1f9);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.3s ease;
+      box-shadow: 0 0 10px #1fd1f960;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 15px #1fd1f9cc;
+    }
+
+    @media (max-width: 768px) {
+      .profile-section {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .button-row {
+        justify-content: center;
+      }
+
+      .btn {
+        width: 90%;
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header / Navbar -->
+  <header class="navbar">
+    <h1>Mukesh R - Portfolio</h1>
+  </header>
+
+  <!-- Profile Section -->
+  <section class="profile-section">
+    <div class="profile-left">
+      <img src="images/profile.jpg" alt="Profile Image" class="profile-img" />
+    </div>
+
+    <div class="profile-right">
+      <h2>Hello, I'm <span class="highlight">Mukesh</span></h2>
+      <h3>AI Developer | Machine Learning | Web Developer | UI Designer | Student</h3>
+      <p>
+        I'm a creative and passionate developer focused on building beautiful and functional websites and smart systems using modern technologies.
+      </p>
+      <p>
+        Currently pursuing my B.Tech in Artificial Intelligence and Machine Learning at Saveetha Engineering College.
+        I have a strong interest in AI development, machine learning, and full-stack web technologies.
+      </p>
+
+      <!-- Buttons -->
+      <div class="button-row">
+        <a href="about.html" class="btn">About Me <i class="fas fa-arrow-right"></i></a>
+        <a href="projects.html" class="btn">Projects <i class="fas fa-code"></i></a>
+        <a href="skills.html" class="btn">Skills <i class="fas fa-tools"></i></a>
+        <a href="education.html" class="btn">Education <i class="fas fa-book"></i></a>
+        <a href="certificate.html" class="btn">Certificates <i class="fas fa-certificate"></i></a>
+        <a href="contact.html" class="btn">Contact <i class="fas fa-envelope"></i></a>
+        <a href="assets/resume.pdf" class="btn" download>Download CV <i class="fas fa-download"></i></a>
+        <a href="https://github.com/Mukesh1807r" class="btn" target="_blank">GitHub <i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/mukesh1807r" class="btn" target="_blank">LinkedIn <i class="fab fa-linkedin"></i></a>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
